@@ -17,7 +17,7 @@ students = [
     }
 ]
 teacher_username = "teacher"
-teacher_password = "admin123"
+teacher_password = "demo_password"
 #Unique student id functions
 def check_student_id(student_id):
     for i in students:
